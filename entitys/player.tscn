@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://clx6tpxpno0rp"]
+
+[ext_resource type="Script" uid="uid://tga8irjw08kg" path="res://entitys/player.gd" id="1_k51nl"]
+[ext_resource type="SpriteFrames" uid="uid://d0wdf6xkrskdl" path="res://entitys/Player/player_sprite_frames.tres" id="2_hbkvy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b4uyv"]
+size = Vector2(19.5, 24)
+
+[node name="Player" type="CharacterBody2D" unique_id=1063755746]
+scale = Vector2(3, 3)
+script = ExtResource("1_k51nl")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=198817030]
+sprite_frames = ExtResource("2_hbkvy")
+animation = &"jump"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1600405624]
+position = Vector2(0.25, 4)
+shape = SubResource("RectangleShape2D_b4uyv")

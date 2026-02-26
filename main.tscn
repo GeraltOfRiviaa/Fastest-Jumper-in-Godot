@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://clx10rugkg8by"]
+
+[ext_resource type="PackedScene" uid="uid://0w8blm05em60" path="res://Scenes/LevelOne.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://clx6tpxpno0rp" path="res://entitys/player.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://ckvnco4jsnkpa" path="res://entitys/Enemys/MicrowaveHead/microwave_head.tscn" id="3_h2yge"]
+
+[node name="main" type="Node" unique_id=790033354]
+
+[node name="LevelOne" parent="." unique_id=338325111 instance=ExtResource("1_0xm2m")]
+
+[node name="Player" parent="." unique_id=1063755746 instance=ExtResource("2_h2yge")]
+position = Vector2(85, 864)
+
+[node name="MicrowaveHead" parent="." unique_id=2062963995 instance=ExtResource("3_h2yge")]
+position = Vector2(1653, 839)
